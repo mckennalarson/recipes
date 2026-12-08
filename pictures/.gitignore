@@ -1,3 +1,7 @@
+log_*
 *.png
-pictures/
+!c.png
+pictures/*/
+!pictures/pie/
+
 
